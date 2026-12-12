@@ -1,0 +1,1184 @@
+:root {
+  color-scheme: light dark;
+
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Editorial Paper & Ink (Light) */
+  --bg-page-light: #fbfaf7;
+  --bg-surface-light: #f4f1ea;
+  --bg-elevated-light: #ede8dc;
+  --text-primary-light: #1c1b19;
+  --text-secondary-light: #57534e;
+  --text-muted-light: #6e6a64;
+  --border-light: rgba(28, 27, 25, 0.14);
+  --border-strong-light: rgba(28, 27, 25, 0.28);
+  --emerald-light: #0f5c45;
+  --emerald-hover-light: #0a4433;
+  --emerald-soft-light: #e5f0eb;
+  --gold-light: #8a6116;
+  --gold-soft-light: #f4ebd8;
+
+  /* Editorial Ink & Charcoal (Dark) */
+  --bg-page-dark: #151412;
+  --bg-surface-dark: #1c1b18;
+  --bg-elevated-dark: #24221e;
+  --text-primary-dark: #ece8e0;
+  --text-secondary-dark: #b4afa6;
+  --text-muted-dark: #948f86;
+  --border-dark: rgba(236, 232, 224, 0.14);
+  --border-strong-dark: rgba(236, 232, 224, 0.28);
+  --emerald-dark: #4ec49b;
+  --emerald-hover-dark: #6ad4ae;
+  --emerald-soft-dark: #173329;
+  --gold-dark: #dfb258;
+  --gold-soft-dark: #2d2515;
+
+  /* Fallback tokens */
+  --bg-page: var(--bg-page-light);
+  --bg-surface: var(--bg-surface-light);
+  --bg-elevated: var(--bg-elevated-light);
+  --text-primary: var(--text-primary-light);
+  --text-secondary: var(--text-secondary-light);
+  --text-muted: var(--text-muted-light);
+  --border: var(--border-light);
+  --border-strong: var(--border-strong-light);
+  --emerald: var(--emerald-light);
+  --emerald-hover: var(--emerald-hover-light);
+  --emerald-soft: var(--emerald-soft-light);
+  --gold: var(--gold-light);
+  --gold-soft: var(--gold-soft-light);
+
+  @media (prefers-color-scheme: dark) {
+    --bg-page: var(--bg-page-dark);
+    --bg-surface: var(--bg-surface-dark);
+    --bg-elevated: var(--bg-elevated-dark);
+    --text-primary: var(--text-primary-dark);
+    --text-secondary: var(--text-secondary-dark);
+    --text-muted: var(--text-muted-dark);
+    --border: var(--border-dark);
+    --border-strong: var(--border-strong-dark);
+    --emerald: var(--emerald-dark);
+    --emerald-hover: var(--emerald-hover-dark);
+    --emerald-soft: var(--emerald-soft-dark);
+    --gold: var(--gold-dark);
+    --gold-soft: var(--gold-soft-dark);
+  }
+
+  @supports (color: light-dark(white, black)) {
+    --bg-page: light-dark(var(--bg-page-light), var(--bg-page-dark));
+    --bg-surface: light-dark(var(--bg-surface-light), var(--bg-surface-dark));
+    --bg-elevated: light-dark(var(--bg-elevated-light), var(--bg-elevated-dark));
+    --text-primary: light-dark(var(--text-primary-light), var(--text-primary-dark));
+    --text-secondary: light-dark(var(--text-secondary-light), var(--text-secondary-dark));
+    --text-muted: light-dark(var(--text-muted-light), var(--text-muted-dark));
+    --border: light-dark(var(--border-light), var(--border-dark));
+    --border-strong: light-dark(var(--border-strong-light), var(--border-strong-dark));
+    --emerald: light-dark(var(--emerald-light), var(--emerald-dark));
+    --emerald-hover: light-dark(var(--emerald-hover-light), var(--emerald-hover-dark));
+    --emerald-soft: light-dark(var(--emerald-soft-light), var(--emerald-soft-dark));
+    --gold: light-dark(var(--gold-light), var(--gold-dark));
+    --gold-soft: light-dark(var(--gold-soft-light), var(--gold-soft-dark));
+  }
+
+  &:has(> head > meta[name='color-scheme'][content='dark']) {
+    color-scheme: dark;
+  }
+
+  &:has(> head > meta[name='color-scheme'][content='light']) {
+    color-scheme: light;
+  }
+
+  accent-color: var(--emerald);
+  scrollbar-color: var(--border-strong) var(--bg-page);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+.serif {
+  font-family: var(--font-serif);
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+a {
+  color: var(--emerald);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--emerald-hover);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--emerald);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.container {
+  width: min(1080px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+/* Masthead */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--bg-page);
+  border-bottom: 1px solid var(--border);
+}
+
+.site-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 58px;
+  padding-block: 0.5rem;
+}
+
+.brand-link {
+  display: flex;
+  flex-direction: column;
+  color: var(--text-primary);
+  text-decoration: none;
+  min-width: 0;
+}
+
+.brand-link:hover {
+  color: var(--emerald);
+}
+
+.brand-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.18rem, 2.2vw, 1.45rem);
+  font-weight: 700;
+  line-height: 1.1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.brand-subtitle {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.3;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-shrink: 0;
+}
+
+.progress-counter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.progress-counter strong {
+  color: var(--emerald);
+  font-weight: 600;
+}
+
+.theme-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 0.65rem;
+  border-radius: 3px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.theme-btn:hover {
+  border-color: var(--emerald);
+  background: var(--bg-surface);
+}
+
+/* Editorial Opening */
+.editorial-intro {
+  padding-block: 2rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.editorial-intro h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 4.2vw, 2.95rem);
+  color: var(--text-primary);
+}
+
+.editorial-lead {
+  margin: 0;
+  max-width: 65ch;
+  color: var(--text-secondary);
+  font-size: 1.02rem;
+}
+
+/* Filter Toolbar */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1rem;
+  margin-top: 1.35rem;
+}
+
+.search-box {
+  position: relative;
+  flex: 1 1 250px;
+}
+
+.search-box svg {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.search-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.55rem 0.85rem 0.55rem 2.35rem;
+  border-radius: 3px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-size: 1rem;
+}
+
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.filter-btn {
+  min-height: 36px;
+  padding: 0.32rem 0.75rem;
+  border-radius: 3px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.filter-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.filter-btn[aria-pressed='true'] {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  color: #ffffff;
+}
+
+.route-toggle-btn {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* Map Figure */
+.map-section {
+  padding-block: 1.5rem 1rem;
+}
+
+.map-figure {
+  margin: 0;
+}
+
+.map-frame {
+  border: 1px solid var(--border-strong);
+  border-radius: 3px;
+  overflow: hidden;
+  background: var(--bg-surface);
+}
+
+.leaflet-wrapper {
+  width: 100%;
+  height: 390px;
+  z-index: 1;
+}
+
+.leaflet-wrapper-detail {
+  width: 100%;
+  height: 320px;
+  z-index: 1;
+}
+
+.map-caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem 1rem;
+  padding-top: 0.6rem;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+}
+
+/* Catalog Directory List */
+.catalog-section {
+  padding-block: 1rem 3.5rem;
+}
+
+.catalog-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border-strong);
+}
+
+.catalog-header h2 {
+  margin: 0;
+  font-size: 1.7rem;
+}
+
+.catalog-count {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.route-notice {
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.catalog-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.catalog-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.45rem 1.5rem;
+  padding-block: 1.15rem;
+  border-bottom: 1px solid var(--border);
+  align-items: start;
+}
+
+.catalog-row-main {
+  min-width: 0;
+}
+
+.catalog-title-line {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.route-index {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--emerald);
+  flex-shrink: 0;
+}
+
+.catalog-title {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.catalog-title:hover {
+  color: var(--emerald);
+  text-decoration: underline;
+}
+
+.catalog-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin-top: 0.25rem;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.status-label {
+  font-weight: 600;
+}
+
+.status-label--kabir {
+  color: var(--emerald);
+}
+
+.status-label--makam {
+  color: var(--gold);
+}
+
+.status-label--rivayet {
+  color: var(--text-secondary);
+}
+
+.catalog-summary {
+  margin: 0.4rem 0 0;
+  max-width: 65ch;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.catalog-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.45rem;
+  padding-top: 0.15rem;
+}
+
+.visit-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 36px;
+  padding: 0.3rem 0.7rem;
+  border-radius: 3px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.84rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.visit-btn:hover {
+  border-color: var(--emerald);
+  color: var(--text-primary);
+}
+
+.visit-btn[aria-pressed='true'] {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  color: #ffffff;
+}
+
+.external-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.external-link:hover {
+  color: var(--emerald);
+}
+
+/* Monograph Detail View */
+.detail-page {
+  padding-block: 1.5rem 4rem;
+}
+
+.detail-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--emerald);
+}
+
+.detail-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.monograph-head {
+  padding-bottom: 1.35rem;
+  border-bottom: 1px solid var(--border-strong);
+  margin-bottom: 1.75rem;
+}
+
+.monograph-head h1 {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.95rem, 4vw, 2.85rem);
+  max-width: 24ch;
+}
+
+.monograph-kunye {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.monograph-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.75rem 1.25rem;
+  margin: 1rem 0 0;
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.monograph-meta dt {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-bottom: 0.15rem;
+}
+
+.monograph-meta dd {
+  margin: 0;
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.historical-note {
+  margin: 1rem 0 0;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  max-width: 65ch;
+}
+
+.tomb-photo-figure {
+  margin: 1.5rem 0 0;
+  padding: 0;
+}
+
+.tomb-photo-img {
+  display: block;
+  width: 100%;
+  max-height: 440px;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  background: var(--bg-surface);
+}
+
+.tomb-photo-caption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.tomb-photo-credit {
+  color: var(--text-muted);
+}
+
+.detail-layout {
+  display: grid;
+  grid-template-columns: 205px minmax(0, 1fr);
+  gap: 2.25rem;
+  align-items: start;
+}
+
+.toc-nav {
+  position: sticky;
+  top: 5rem;
+}
+
+.toc-title {
+  margin: 0 0 0.6rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.toc-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  border-left: 2px solid transparent;
+  padding: 0.35rem 0.65rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.toc-btn:hover {
+  color: var(--text-primary);
+}
+
+.toc-btn[aria-current='true'] {
+  color: var(--emerald);
+  border-left-color: var(--emerald);
+  font-weight: 600;
+}
+
+.monograph-body {
+  max-width: 65ch;
+}
+
+.prose-section {
+  padding-top: 1.5rem;
+  margin-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  scroll-margin-top: 5rem;
+}
+
+.prose-section:first-child {
+  padding-top: 0;
+  margin-top: 0;
+  border-top: none;
+}
+
+.prose-section h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.65rem;
+  color: var(--text-primary);
+}
+
+.prose-section p {
+  margin: 0 0 0.9rem;
+  color: var(--text-secondary);
+}
+
+.prose-section p:last-child {
+  margin-bottom: 0;
+}
+
+.hadith-meta-line {
+  margin: -0.35rem 0 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--emerald);
+}
+
+.hadith-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+.hadith-group {
+  margin-top: 1.25rem;
+}
+
+.hadith-subhead {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-serif);
+  font-size: 1.28rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.hadith-quote {
+  margin: 1rem 0 0;
+  padding: 0.35rem 0 0.35rem 1.1rem;
+  border-inline-start: 2px solid var(--border-strong);
+}
+
+.hadith-topic {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.hadith-quote p {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-serif);
+  font-size: 1.22rem;
+  line-height: 1.45;
+  font-style: italic;
+  color: var(--text-primary);
+}
+
+.hadith-cite {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--emerald);
+}
+
+.hadith-archive-note {
+  margin-top: 1.25rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* Lazy-loaded Kutub-i Sitte Archive Panel */
+.archive-panel {
+  margin-top: 1.35rem;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 0.9rem 0;
+}
+
+.archive-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 3px;
+  min-height: 44px;
+  padding: 0.55rem 0.9rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--emerald);
+  text-align: left;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.archive-toggle:hover {
+  border-color: var(--emerald);
+  background: var(--bg-elevated);
+}
+
+.archive-body {
+  margin-top: 1rem;
+}
+
+.archive-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.archive-search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.archive-search-icon {
+  position: absolute;
+  left: 0.75rem;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.archive-search {
+  width: 100%;
+  min-height: 40px;
+  padding: 0.45rem 0.75rem 0.45rem 2.2rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 3px;
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 0.92rem;
+}
+
+.archive-search:focus {
+  outline: 2px solid var(--emerald);
+  outline-offset: 1px;
+}
+
+.archive-count-note {
+  margin: 0.85rem 0 0;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.archive-status {
+  margin: 0.75rem 0;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.archive-list {
+  margin-top: 0.5rem;
+}
+
+.archive-hadith-item {
+  margin: 0.9rem 0 0;
+  padding: 0.55rem 0 0.55rem 1rem;
+  border-inline-start: 2px solid var(--border-strong);
+}
+
+.archive-hadith-item p {
+  margin: 0 0 0.35rem;
+  font-size: 0.96rem;
+  line-height: 1.6;
+  color: var(--text-primary);
+}
+
+.archive-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1.15rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border);
+}
+
+.archive-page-label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.archive-source-note {
+  margin: 0.85rem 0 0;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.tomb-timeline {
+  margin: 1.25rem 0 0;
+  border-top: 1px solid var(--border);
+}
+
+.tomb-timeline-row {
+  display: grid;
+  grid-template-columns: 165px minmax(0, 1fr);
+  gap: 0.35rem 1.25rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--border);
+  align-items: baseline;
+}
+
+.tomb-timeline-row dt {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--emerald);
+}
+
+.tomb-timeline-row dd {
+  margin: 0;
+  font-size: 0.96rem;
+  color: var(--text-secondary);
+}
+
+.tomb-inscriptions {
+  margin-top: 1.5rem;
+}
+
+.inscription-block {
+  margin: 1rem 0 0;
+  padding: 0.45rem 0 0.45rem 1.1rem;
+  border-inline-start: 2px solid var(--emerald);
+}
+
+.inscription-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+}
+
+.inscription-verse {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  line-height: 1.55;
+  color: var(--text-primary);
+}
+
+.inscription-line {
+  display: block;
+}
+
+.inscription-cite {
+  margin-top: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* Map Tabs (accessible underline indicator per modern-web-guidance) */
+.tablist {
+  display: flex;
+  overflow-x: auto;
+  gap: 0.25rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 0.85rem;
+}
+
+.tab-btn {
+  position: relative;
+  flex: none;
+  background: none;
+  border: none;
+  min-height: 44px;
+  padding: 0.55rem 0.9rem;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.tab-btn[aria-selected='true'] {
+  color: var(--emerald);
+}
+
+.tab-btn[aria-selected='true']::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 3px solid var(--emerald);
+}
+
+.map-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.85rem 1rem;
+  margin-top: 0.85rem;
+}
+
+.map-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.primary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 40px;
+  padding: 0.45rem 0.95rem;
+  border-radius: 3px;
+  background: var(--emerald);
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+}
+
+.primary-btn:hover {
+  background: var(--emerald-hover);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 40px;
+  padding: 0.45rem 0.9rem;
+  border-radius: 3px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.secondary-btn:hover {
+  border-color: var(--emerald);
+  color: var(--emerald);
+  text-decoration: none;
+}
+
+.sources-list {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--text-secondary);
+}
+
+.sources-list li {
+  margin-bottom: 0.5rem;
+}
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding-block: 1.75rem;
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+@media (max-width: 820px) {
+  .detail-layout {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .toc-nav {
+    position: static;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.75rem;
+  }
+
+  .toc-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .toc-btn {
+    width: auto;
+    border-left: none;
+    border-bottom: 2px solid transparent;
+    padding: 0.3rem 0.5rem;
+  }
+
+  .toc-btn[aria-current='true'] {
+    border-left-color: transparent;
+    border-bottom-color: var(--emerald);
+  }
+}
+
+@media (max-width: 640px) {
+  .brand-subtitle {
+    display: none;
+  }
+
+  .route-toggle-btn {
+    margin-left: 0;
+  }
+
+  .catalog-row {
+    grid-template-columns: 1fr;
+  }
+
+  .catalog-actions {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  .tomb-timeline-row {
+    grid-template-columns: 1fr;
+  }
+}

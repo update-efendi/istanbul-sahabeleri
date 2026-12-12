@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        document.querySelector('meta[name="color-scheme"]').content =
+          localStorage.getItem('color-scheme') ?? 'light dark';
+      } catch (e) {}
+    </script>
+    <title>İstanbul'da Medfun Sahabeler | Biyografi, Hadis ve Ziyaret Rehberi</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta
+      name="description"
+      content="İstanbul'un Eyüpsultan, Fatih ve Beyoğlu ilçelerinde kabir veya makamları bulunan sahabelerin biyografileri, Müslüman oluşları, menkıbeleri, hadis rivayetleri ve ziyaret haritası."
+    />
+    <meta property="og:title" content="İstanbul'da Medfun Sahabeler | Biyografi, Hadis ve Ziyaret Rehberi" />
+    <meta
+      property="og:description"
+      content="Eyüpsultan, Fatih ve Beyoğlu ilçelerinde kabri veya makamı bulunan sahabeler ve tâbiîn büyükleri için ücretsiz biyografi, hadis arşivi, türbe tarihçesi ve ziyaret haritası."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

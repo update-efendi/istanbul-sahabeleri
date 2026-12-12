@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "targets": [
+    "src"
+  ],
+  "items": [
+    {
+      "kind": "file",
+      "value": "src/App.tsx",
+      "file": "src/App.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "mailto:?subject=İstanbul%20Sahabeleri%20-%20Bilgi%20Düzeltme%20%2F%20Katkı",
+      "line": 333,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick closeDetail",
+      "line": 84,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick toggleTheme",
+      "line": 105,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onToggleVisited toggleVisited",
+      "line": 120,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onBack closeDetail",
+      "line": 121,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setQuery",
+      "line": 145,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setDistrictFilter",
+      "line": 157,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setStatusFilter",
+      "line": 178,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSelect openDetail",
+      "line": 192,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setRouteMode",
+      "line": 211,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick toggleVisited",
+      "line": 266,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick openDetail",
+      "line": 294,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/DetailView.tsx",
+      "file": "src/components/DetailView.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#biyografi",
+      "line": 159,
+      "file": "src/components/DetailView.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "#musluman-olusu",
+      "line": 162,
+      "file": "src/components/DetailView.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "#menkibeler",
+      "line": 165,
+      "file": "src/components/DetailView.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "#hadis",
+      "line": 168,
+      "file": "src/components/DetailView.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "#harita",
+      "line": 171,
+      "file": "src/components/DetailView.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "#kaynakca",
+      "line": 174,
+      "file": "src/components/DetailView.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onBack",
+      "line": 115,
+      "file": "src/components/DetailView.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onToggleVisited",
+      "line": 135,
+      "file": "src/components/DetailView.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMapTab",
+      "line": 237,
+      "file": "src/components/DetailView.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMapTab",
+      "line": 247,
+      "file": "src/components/DetailView.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "biyografi",
+      "line": 180,
+      "file": "src/components/DetailView.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "musluman-olusu",
+      "line": 190,
+      "file": "src/components/DetailView.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "menkibeler",
+      "line": 200,
+      "file": "src/components/DetailView.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "hadis",
+      "line": 210,
+      "file": "src/components/DetailView.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "harita",
+      "line": 224,
+      "file": "src/components/DetailView.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "kaynakca",
+      "line": 323,
+      "file": "src/components/DetailView.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/OverviewMap.tsx",
+      "file": "src/components/OverviewMap.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/data/sahabeler.ts",
+      "file": "src/data/sahabeler.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/data/sahabelerPart1.ts",
+      "file": "src/data/sahabelerPart1.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/data/sahabelerPart2.ts",
+      "file": "src/data/sahabelerPart2.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/hooks/useTheme.ts",
+      "file": "src/hooks/useTheme.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/hooks/useVisited.ts",
+      "file": "src/hooks/useVisited.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/main.tsx",
+      "file": "src/main.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/styles/theme.css",
+      "file": "src/styles/theme.css",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/types/sahabe.ts",
+      "file": "src/types/sahabe.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/utils/geo.ts",
+      "file": "src/utils/geo.ts",
+      "line": 1
+    }
+  ]
+}
