@@ -250,15 +250,15 @@ export const SAHABELER_PART_1: SahabeEntry[] = [
         },
         {
           relation: 'ilgili',
-          topic: 'Ensar ve nesillerine nebevî mağfiret duası',
-          text: 'Allah’ım! Ensar’a, Ensar’ın çocuklarına ve çocuklarının çocuklarına mağfiret eyle.',
-          source: 'Buhârî, Menâkıbü’l-Ensâr 6; Müslim, Fezâilü’s-Sahâbe 178',
-        },
-        {
-          relation: 'ilgili',
           topic: 'Allah yolunda yapılan sabah-akşam yürüyüşü',
           text: 'Allah yolunda bir sabah veya bir akşam yürüyüşü, dünya ve içindeki her şeyden daha hayırlıdır.',
           source: 'Buhârî, Cihâd 5; Müslim, İmâre 113',
+        },
+        {
+          relation: 'ilgili',
+          topic: 'Ensar ve nesillerine nebevî mağfiret duası',
+          text: 'Allah’ım! Ensar’a, Ensar’ın çocuklarına ve çocuklarının çocuklarına mağfiret eyle.',
+          source: 'Buhârî, Menâkıbü’l-Ensâr 6; Müslim, Fezâilü’s-Sahâbe 178',
         },
       ],
     },
@@ -965,7 +965,7 @@ export const SAHABELER_PART_1: SahabeEntry[] = [
         {
           relation: 'ilgili',
           topic: 'Müminin kabir ve ahiret huzuru',
-          text: 'Cennet bahçelerinden bir bahçe olan kabir veya cehennem çukurlarından bir çukur... (Salih müminin kabri nurla genişletilir).',
+          text: 'Kabir, ya cennet bahçelerinden bir bahçe ya da cehennem çukurlarından bir çukurdur.',
           source: 'Tirmizî, Kıyâmet 26',
         },
       ],

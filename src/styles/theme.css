@@ -794,16 +794,9 @@ input:focus-visible {
 }
 
 .hadith-quote {
-  margin: 1rem 0 0;
-  padding: 0.35rem 0 0.35rem 1.1rem;
+  margin: 1.05rem 0 0;
+  padding: 0.4rem 0 0.4rem 1.1rem;
   border-inline-start: 2px solid var(--border-strong);
-}
-
-.hadith-topic {
-  font-size: 0.84rem;
-  font-weight: 600;
-  color: var(--text-muted);
-  margin-bottom: 0.25rem;
 }
 
 .hadith-quote p {

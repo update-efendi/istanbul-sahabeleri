@@ -377,8 +377,7 @@ export function DetailView({
                         </h3>
                         {raviList.map((nar, idx) => (
                           <blockquote key={`ravi-${idx}`} className="hadith-quote">
-                            <div className="hadith-topic">{nar.topic}</div>
-                            <p>“{nar.text}”</p>
+                            <p>{nar.text}</p>
                             <footer className="hadith-cite">
                               <cite>{nar.source}</cite>
                             </footer>
@@ -394,8 +393,7 @@ export function DetailView({
                         </h3>
                         {ilgiliList.map((nar, idx) => (
                           <blockquote key={`ilgili-${idx}`} className="hadith-quote">
-                            <div className="hadith-topic">{nar.topic}</div>
-                            <p>“{nar.text}”</p>
+                            <p>{nar.text}</p>
                             <footer className="hadith-cite">
                               <cite>{nar.source}</cite>
                             </footer>
